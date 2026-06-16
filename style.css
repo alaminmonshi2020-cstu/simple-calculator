@@ -1,0 +1,180 @@
+/* =========================
+   GLOBAL RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#020617);
+    color:white;
+    padding:30px;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+
+.container{
+    max-width:900px;
+    margin:auto;
+}
+
+/* TITLE */
+h1{
+    text-align:center;
+    margin-bottom:25px;
+    font-size:2rem;
+    letter-spacing:1px;
+}
+
+/* =========================
+   TABS
+========================= */
+
+.tabs{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    justify-content:center;
+    margin-bottom:20px;
+}
+
+.tabs button{
+    padding:10px 15px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    background:#1e293b;
+    color:white;
+    transition:0.2s;
+}
+
+.tabs button:hover{
+    background:#334155;
+    transform:translateY(-2px);
+}
+
+/* =========================
+   TAB CONTENT CARD
+========================= */
+
+.tab-content{
+    display:none;
+    background:rgba(30,41,59,0.9);
+    padding:25px;
+    border-radius:18px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.4);
+    backdrop-filter: blur(10px);
+}
+
+.active{
+    display:block;
+}
+
+/* =========================
+   INPUT FIELDS
+========================= */
+
+input,
+select{
+    width:100%;
+    padding:14px;
+    margin:10px 0;
+    border:none;
+    border-radius:10px;
+    background:#0f172a;
+    color:white;
+    outline:none;
+}
+
+/* =========================
+   BUTTON GENERAL
+========================= */
+
+button{
+    padding:12px 15px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    background:#2563eb;
+    color:white;
+    transition:0.2s;
+    font-weight:bold;
+}
+
+button:hover{
+    background:#1d4ed8;
+    transform:scale(1.03);
+}
+
+/* =========================
+   CALCULATOR DISPLAY
+========================= */
+
+#display{
+    width:100%;
+    height:90px;
+    font-size:2rem;
+    text-align:right;
+    padding:15px;
+    margin-bottom:15px;
+    border-radius:15px;
+    background:#0b1220;
+    color:white;
+    border:none;
+}
+
+/* =========================
+   CALCULATOR GRID (PRO)
+========================= */
+
+.calculator-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:12px;
+}
+
+/* BUTTON SIZE */
+.calculator-grid button{
+    height:65px;
+    font-size:1.2rem;
+    border-radius:15px;
+    transition:0.2s;
+}
+
+/* NUMBER BUTTONS */
+.calculator-grid button:not(.clear-btn){
+    background:#1f2937;
+}
+
+/* OPERATOR STYLE */
+.calculator-grid button:nth-child(4n){
+    background:#f97316;
+}
+
+/* CLEAR BUTTON */
+.clear-btn{
+    grid-column:span 4;
+    background:#ef4444;
+    font-size:1.2rem;
+}
+
+/* ACTIVE PRESS EFFECT */
+.calculator-grid button:active{
+    transform:scale(0.95);
+}
+
+/* =========================
+   RESULT TEXT
+========================= */
+
+p{
+    margin-top:15px;
+    font-size:20px;
+    font-weight:bold;
+}

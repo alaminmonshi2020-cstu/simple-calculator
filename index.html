@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Calculator Suite</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Simple Calculator</h1>
+
+    <div class="tabs">
+        <button onclick="showTab('calculator')">Calculator</button>
+        <button onclick="showTab('age')">Age</button>
+        <button onclick="showTab('bmi')">BMI</button>
+        <button onclick="showTab('temperature')">Temperature</button>
+        <button onclick="showTab('percentage')">Percentage</button>
+        <button onclick="showTab('unit')">Unit Converter</button>
+    </div>
+
+    <!-- Calculator -->
+    <div id="calculator" class="tab-content active">
+
+        <input type="text" id="display" readonly>
+
+        <div class="calculator-grid">
+
+            <button onclick="appendValue('7')">7</button>
+            <button onclick="appendValue('8')">8</button>
+            <button onclick="appendValue('9')">9</button>
+            <button onclick="appendValue('/')">÷</button>
+
+            <button onclick="appendValue('4')">4</button>
+            <button onclick="appendValue('5')">5</button>
+            <button onclick="appendValue('6')">6</button>
+            <button onclick="appendValue('*')">×</button>
+
+            <button onclick="appendValue('1')">1</button>
+            <button onclick="appendValue('2')">2</button>
+            <button onclick="appendValue('3')">3</button>
+            <button onclick="appendValue('-')">−</button>
+
+            <button onclick="appendValue('0')">0</button>
+            <button onclick="appendValue('.')">.</button>
+            <button onclick="calculate()">=</button>
+            <button onclick="appendValue('+')">+</button>
+
+            <button class="clear-btn" onclick="clearDisplay()">Clear</button>
+
+        </div>
+
+    </div>
+
+    <!-- Age Calculator -->
+    <div id="age" class="tab-content">
+
+        <h2>Age Calculator</h2>
+
+        <input type="date" id="birthDate">
+
+        <button onclick="calculateAge()">Calculate Age</button>
+
+        <p id="ageResult"></p>
+
+    </div>
+
+    <!-- BMI Calculator -->
+    <div id="bmi" class="tab-content">
+
+        <h2>BMI Calculator</h2>
+
+        <input type="number" id="weight" placeholder="Weight (kg)">
+        <input type="number" id="height" placeholder="Height (m)">
+
+        <button onclick="calculateBMI()">Calculate BMI</button>
+
+        <p id="bmiResult"></p>
+
+    </div>
+
+    <!-- Temperature Converter -->
+    <div id="temperature" class="tab-content">
+
+        <h2>Temperature Converter</h2>
+
+        <input type="number" id="tempValue">
+
+        <select id="tempType">
+            <option value="cToF">Celsius → Fahrenheit</option>
+            <option value="fToC">Fahrenheit → Celsius</option>
+        </select>
+
+        <button onclick="convertTemperature()">Convert</button>
+
+        <p id="tempResult"></p>
+
+    </div>
+
+    <!-- Percentage Calculator -->
+    <div id="percentage" class="tab-content">
+
+        <h2>Percentage Calculator</h2>
+
+        <input type="number" id="obtainedMarks" placeholder="Obtained Marks">
+        <input type="number" id="totalMarks" placeholder="Total Marks">
+
+        <button onclick="calculatePercentage()">Calculate</button>
+
+        <p id="percentageResult"></p>
+
+    </div>
+
+    <!-- Unit Converter -->
+    <div id="unit" class="tab-content">
+
+        <h2>Unit Converter</h2>
+
+        <input type="number" id="unitValue">
+
+        <select id="unitType">
+            <option value="mToKm">Meter → Kilometer</option>
+            <option value="kmToM">Kilometer → Meter</option>
+            <option value="kgToG">Kilogram → Gram</option>
+            <option value="gToKg">Gram → Kilogram</option>
+        </select>
+
+        <button onclick="convertUnit()">Convert</button>
+
+        <p id="unitResult"></p>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
